@@ -1,0 +1,134 @@
+:root {
+  /* Colors */
+  --white: hsl(0, 0%, 100%);
+  --stone-100: hsl(30, 54%, 90%);
+  --stone-150: hsl(30, 18%, 87%);
+  --stone-600: hsl(30, 10%, 34%);
+  --stone-900: hsl(24, 5%, 18%);
+  --brown: hsl(14, 45%, 36%);
+  --rose-800: hsl(332, 51%, 32%);
+  --rose-50: hsl(330, 100%, 98%);
+
+  /* font family */
+  --font-primary: "Young Serif", serif;
+  --font-secondary: "Outfit", sans-serif;
+
+  /* Font Size */
+  --font-description: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-secondary);
+  background: var(--stone-100);
+  padding: 4rem;
+}
+
+.container {
+  background: var(--white);
+  width: 520px;
+  padding: 25px;
+  border-radius: 20px;
+  margin: 0 auto;
+}
+
+/* Header Style */
+header img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+h2 {
+  font-family: var(--font-primary);
+  padding: 10px 0;
+  font-weight: 400;
+}
+
+p {
+  color: var(--stone-600);
+  font-size: var(--font-description);
+}
+
+/* Prepartion Section Style */
+.preparation-part {
+    padding: 20px;
+    background-color: var(--rose-50);
+    margin-top: 20px;
+
+}
+h4 {
+    color: var(--rose-800);
+    margin-bottom: 10px;
+   
+}
+.preparation-part li::marker {
+  color: var(--rose-800);
+  font-weight: 600;
+}
+
+ul,
+ol {
+  padding: 0 20px;
+}
+
+h3 {
+  color: var(--brown);
+  font-family: var(--font-primary);
+  font-weight: 400;
+  margin: 10px 0;
+}
+
+li {
+  font-size: var(--font-description);
+  color: var(--stone-600);
+  padding: 4px 10px;
+}
+
+li::marker {
+  color: var(--brown);
+  font-weight: 600;
+}
+
+hr {
+  color: var(--stone-150);
+  opacity: 0.5;
+  margin: 20px 0;
+}
+
+span {
+  color: var(--stone-900);
+  font-weight: 600;
+}
+
+/* Table Style */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 10px;
+}
+
+tr {
+  border-bottom: 1px solid var(--stone-150);
+  font-size: var(--font-description);
+  color: var(--stone-600);
+}
+
+td {
+  padding: 10px;
+}
+
+tr:last-child {
+  border-bottom: none;
+}
+
+td:last-child {
+  font-weight: 600;
+  color: var(--brown);
+}
+
